@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+sentence-transformers>=3.0,<6
+transformers>=4.45,<5
+torch>=2.2,<3
+pypdf>=5,<7
+openai>=1.68,<

@@ -1,0 +1,5 @@
+2026-12-05 11:52:29.560 Uvicorn server started on 0.0.0.0:8501
+2026-12-05 11:52:30.011 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.
+Device set to use cpu
+Token indices sequence length is longer than the specified maximum sequence length for this model (736 > 512). Running this sequence through the model will result in indexing errors
